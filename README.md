@@ -1,7 +1,7 @@
 # The Minimax Cost of Replicating Linear Bandit Actions
 
-How much extra regret is needed to reproduce the same sequence of stochastic linear bandit actions across independent runs with shared randomness? Two bandit runs share random seeds but observe independent rewards. We determine the regret cost of requiring the full action sequences to match with high probability. On ellipsoids the ordered semiaxes determine the rate, and a local lower bound quantifies the cost near a strong signal.
+[Paper](main.pdf) | [Paper page](https://andotheror.github.io/p/the-minimax-cost-of-replicating-linear-bandit-actions.html) | [DOI](https://doi.org/10.5281/zenodo.25627444)
 
-Keywords: replicable linear bandits, minimax regret, ellipsoids, experimental design
+How much regret is required to replicate every action of a stochastic linear bandit on independent data with the same random seed? The minimax rate grows as the dimension to the power three halves times the square root of the horizon divided by the disagreement tolerance, capped at the horizon. The upper bound covers fixed compact action sets under the stated norm constraints.
 
-[Paper](main.pdf) | [Publication page](https://andotheror.github.io/p/the-minimax-cost-of-replicating-linear-bandit-actions.html) | [DOI](https://doi.org/10.5281/zenodo.25617283)
+Keywords: linear bandits, replicability, ellipsoids, minimax regret
