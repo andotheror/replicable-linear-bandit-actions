@@ -4,6 +4,6 @@
 
 How much regret is required to replicate every action of a stochastic linear bandit on independent data with the same random seed?
 
-The minimax rate grows as the dimension to the power three halves times the square root of the horizon divided by the disagreement tolerance, capped at the horizon. The upper bound covers fixed compact action sets under the stated norm constraints. The matching lower bound holds on the Euclidean ball with Gaussian noise, even for adaptive policies. For ellipsoidal action sets, the ordered semiaxes determine the rate. The paper also characterizes how a high-probability guarantee on realized action sequences trades off against expected regret.
+For dimension d, horizon T and small disagreement tolerance ρ, the minimax expected regret is Θ(min{T, d√(dT)/ρ}), so the price of replicating actions grows inversely with ρ until the linear cap. The upper bound covers fixed compact action sets under the stated norm constraints. The matching lower bound holds on the Euclidean ball with Gaussian noise, even for adaptive policies. For ellipsoidal action sets, the ordered semiaxes determine the rate. The paper also characterizes how a high-probability guarantee on realized action sequences trades off against expected regret.
 
 Keywords: linear bandits, replicability, ellipsoids, minimax regret
